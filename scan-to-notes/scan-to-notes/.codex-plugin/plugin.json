@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "category": "Productivity",
+    "defaultPrompt": "/scan-to-notes Turn this scanned lecture PDF into typeset notes",
+    "developerName": "Lakshminarasimhan Santhanam",
+    "displayName": "Scan to Notes",
+    "shortDescription": "Scans to verified, typeset notes",
+    "longDescription": "Turn scanned or handwritten PDFs and images (lecture notes, slides, whiteboards, textbook photos) into verified, typeset notes.",
+    "capabilities": []
+  },
+  "name": "scan-to-notes",
+  "version": "1.0.0",
+  "description": "Turn scanned or handwritten PDFs and images (lecture notes, slides, whiteboards, textbook photos) into verified, typeset notes.",
+  "author": {
+    "name": "Lakshminarasimhan Santhanam",
+    "email": "sln2737@gmail.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

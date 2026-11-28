@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "sln2737@gmail.com",
+    "name": "Lakshminarasimhan Santhanam"
+  },
+  "description": "Turn scanned or handwritten PDFs and images (lecture notes, slides, whiteboards, textbook photos) into verified, typeset notes.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "defaultPrompt": "/scan-to-notes Turn this scanned lecture PDF into typeset notes",
+        "developerName": "Lakshminarasimhan Santhanam",
+        "displayName": "Scan to Notes",
+        "shortDescription": "Scans to verified, typeset notes"
+      }
+    }
+  },
+  "name": "scan-to-notes",
+  "version": "1.0.0"
+}

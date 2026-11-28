@@ -1,6 +1,6 @@
 # Plugins
 
-Source packages for 13 skills-based plugins by Lakshminarasimhan S. Each named folder contains the package directory matching its manifest identifier.
+Source packages for 14 skills-based plugins by Lakshminarasimhan S. Each named folder contains the package directory matching its manifest identifier.
 
 | Plugin | Version |
 | --- | --- |
@@ -14,6 +14,7 @@ Source packages for 13 skills-based plugins by Lakshminarasimhan S. Each named f
 | [Off-Axis](./off-axis/off-axis/) | `1.0.0` |
 | [Panini](./panini/gpt-f4f33275c17d3f8481291079ecdac0ff/) | `0.1.2` |
 | [Sanjaya Uvacca](./sanjaya-uvacca/gpt-483c583746bd556469e92c3edb81d43a/) | `0.6.3` |
+| [Scan to Notes](./scan-to-notes/scan-to-notes/) | `1.0.0` |
 | [Sigandi](./sigandi/gpt-c4b2db940de08a0ad989175af89fe666/) | `0.1.1+bundle.35e8b4d9ca43c6f3f3c5614fab6bc201` |
 | [Vishwa Karma](./vishwa-karma/gpt-59aba4ff6c1941b1d66dfbadf5d5bf07/) | `0.7.1+bundle.100e2432c9152808d5797d2509af7a72` |
 | [Vyas](./vyas/gpt-158a8ded3c81dd8d302e9ccc5c2a7963/) | `0.2.1+bundle.0b4c0372e468e788d061a71454cfe1f0` |
